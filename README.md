@@ -15,7 +15,7 @@ Evaluating five years of Iranian Psychiatry Research Using AI Agents
 - **Primary Unit of analysis:** Individual published article
 - **Secondary units:** Claims, references, statistical tests, tables, and figures
 - **Population:** All eligible articles
-- **Sampling:** Census
+- **Sampling:** Census or random sampling
 - **Data collection:** Multi-agent AI pipeline
 - **Validation:** Human expert assessment of a representative sample
 - **Analysis:** Descriptive, analytical, and multilevel statistical analysis
