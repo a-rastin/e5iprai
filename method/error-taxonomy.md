@@ -5,8 +5,8 @@
 - Inconsistent sample sizes
 - Discrepancies between abstract and full text
 - Discrepancies between tables and text
-- Discrepancies between figures and tables
-- Incorrect percentages
+- Discrepancies between charts and text
+- Incorrect percentages (e.g. Five of ten samples (25%))
 - Inconsistent inclusion and exclusion criteria
 - Inconsistent study dates
 - Inconsistent outcome definitions
@@ -20,7 +20,6 @@
 - Incorrect interpretation of statistical significance
 - Unaddressed multiple comparisons
 - Incorrect sample size calculations
-- Incompatibility between summary statistics
 - Incorrect effect size calculations
 - Inadequate handling of missing data
 - Potential model over-fitting
@@ -82,16 +81,8 @@
 ## Research integrity indicators
 
 - Incompatible participant numbers.
-- Mathematically impossible summary statistics.
+- Mathematically impossible statistics.
 - Suspiciously duplicated numerical patterns.
 - Undisclosed overlapping study populations.
 
 
-## Inter-study inconsistencies
-
-- Contradictory findings across comparable studies.
-- Incompatible treatment effect estimates.
-- Conflicting diagnostic thresholds.
-- Conflicting recommendations.
-- Inconsistent definitions of the same condition.
-- Unexplained differences in reported prevalence.
