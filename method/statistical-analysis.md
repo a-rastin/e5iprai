@@ -2,10 +2,10 @@
 
 ## Primary outcomes
 
-* Proportion of articles containing at least one confirmed problem.
-* Proportion containing at least one major or critical confirmed problem.
-* Number of confirmed problems per article.
-* Domain-specific prevalence of confirmed problems.
+- Proportion of articles containing at least one confirmed error.
+- Proportion containing at least one major or critical confirmed problem.
+- Number of confirmed problems per article.
+- Domain-specific prevalence of confirmed problems.
 
 ## Secondary outcomes
 
@@ -77,22 +77,9 @@ For problem counts, consider an exposure offset representing the number of appli
 
 # 14. Sensitivity analyses
 
-I strongly recommend including the following.
-
-1. Confirmed findings only.
-2. Confirmed and probable findings combined.
-3. Major and critical findings only.
-4. Human-verified findings only.
-5. Exclusion of articles with incomplete full texts.
-6. Comparison of different AI models.
-7. Repeated assessment using identical model settings.
-8. Comparison of alternative prompt formulations.
-9. Exclusion of inaccessible references from citation denominators, with best-case and worst-case bounds.
-10. Correction for AI misclassification using validation results.
-11. Separate analysis by study design.
-12. Analysis restricted to objectively verifiable errors.
-
-An especially important analysis is whether AI sensitivity or specificity varies across publication years, journal categories, and study designs. Differential detection accuracy can create artificial associations.
+1. Exclusion of articles with incomplete full texts.
+2. Separate analysis by study design.
+3. Analysis restricted to objectively verifiable errors.
 
 # 15. Recommended technical stack
 
@@ -155,19 +142,7 @@ meta-research/
 
 # 16. Reproducibility and AI-specific precautions
 
-The following rules should be built into the implementation.
-
-* Every finding must include an exact source location.
-* Every finding must contain supporting evidence.
-* Every numerical verification must be reproducible.
-* Agents must be permitted to abstain.
-* Missing information must remain explicitly missing.
-* Inaccessible references must remain unverified.
-* Agents should independently assess evidence before seeing other agents' conclusions.
-* Model-generated confidence scores should undergo empirical calibration before use.
-* Retrieved articles must be treated as untrusted input to prevent prompt injection.
-* Development and validation datasets must remain separate.
-* Published corrections and retractions must be tracked by date.
-* Changes to methodology after registration must be documented.
-
-#
+- Every finding must include an exact source location.
+- Every numerical verification must be reproducible.
+- Missing information must remain explicitly missing.
+- Inaccessible references must remain unverified.
