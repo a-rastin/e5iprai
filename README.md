@@ -24,21 +24,16 @@ Evaluating five years of Iranian Psychiatry Research Using AI Agents
 
 ## Implementation Phases
 
-# 17. Recommended implementation phases
-
-| Phase      | Activity                              | Estimated duration |
-| ---------- | ------------------------------------- | ------------------ |
-| 1          | Research question and scope           | 1 week             |
-| 2          | Taxonomy and assessment manual        | 2–3 weeks          |
-| 3          | Protocol development and registration | 1–2 weeks          |
-| 4          | Retrieval and database implementation | 2 weeks            |
-| 5          | Agent development                     | 3–6 weeks          |
-| 6          | Pilot testing                         | 2–3 weeks          |
-| 7          | Independent validation                | 4–8 weeks          |
-| 8          | Full-scale automated assessment       | 1–4 weeks          |
-| 9          | Human adjudication                    | 4–12 weeks         |
-| 10         | Statistical analysis                  | 2–3 weeks          |
-| 11         | Manuscript preparation                | 3–4 weeks          |
+| Phase | Activity |
+| --- | --- |
+| 1 | Taxonomy development |
+| 2 | Protocol development |
+| 3 | Database implementation |
+| 4 | Agent development |
+| 5 | Automated assessment |
+| 6 | Human adjudication |
+| 7 | Statistical analysis |
+| 8 | Manuscript preparation |
 
 
 
