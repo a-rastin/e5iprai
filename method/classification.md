@@ -19,6 +19,4 @@
 | Indeterminate | Insufficient information                                            |
 | Rejected      | Initial flag refuted during verification                            |
 
-I recommend using confirmed findings for the primary analysis and including probable findings in sensitivity analyses.
-
-Avoid creating an overall article quality score unless its weighting system and measurement validity have been established.
+We are not going to create an overall article quality score.

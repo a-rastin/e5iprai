@@ -2,10 +2,9 @@
 
 ## Flowchart
 
-```flowchart TD
-A["Literature databases"] --> B["Retrieval agent"]
-B --> C["Screening agent"]
-C --> D["Full-text extraction"]
+```
+flowchart TD
+C["Screening agent"] --> D["Full-text extraction"]
 D --> E["Structured article database"]
 
 E --> F["Statistical agent"]

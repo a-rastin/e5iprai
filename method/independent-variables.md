@@ -10,10 +10,7 @@
 - Funding source
 - Industry sponsorship
 - Open-access status
-- Preregistration status
 - Number of references
-- Number of self-citation
-- Article length
-- Number of statistical tests
+- Prevalence of self-citations
 - Availability of raw data
 - Availability of analysis code
