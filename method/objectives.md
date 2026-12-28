@@ -6,9 +6,8 @@ To evaluate scientific quality and integrity (the prevalence of verifiable scien
 
 ## Secondary Objectives
 
-- Determine the prevalence of different categories of problems.
-- Investigate associations between article characteristics and detected problems.
-- Assess whether higher-impact journals publish articles with fewer problems.
-- Identify commonly recurring patterns of scientific errors.
-- Identify discrepancies and contradictions between studies addressing similar research questions.
+- Determine the prevalence of papers that published raw data of the study.
+- Determine the prevalence of different categories of errors (based on [`error taxonomy`](/method/error-taxonomy.md) ).
+- Investigate associations between [`independent variables`](/method/independent-variables.md) and detected errors.
+
 
