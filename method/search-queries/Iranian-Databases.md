@@ -1,13 +1,20 @@
-Persian databases may have inconsistent support for Boolean operators, stemming and Persian character normalization. I recommend running individual keyword searches wherever advanced Boolean functionality is unavailable.
-3.1. Persian publication date range
-The equivalent Solar Hijri period is approximately:
+# Persian Databases
+
+Persian databases may have inconsistent support for Boolean operators, stemming and Persian character normalization.
+
+## Date Range
+
 Gregorian date	Solar Hijri date
 2021-01-01	۱۳۹۹/۱۰/۱۲
 2026-12-31	۱۴۰۵/۱۰/۱۰
+
 For databases supporting year-only filters, select ۱۳۹۹ تا ۱۴۰۵ and exclude records outside the Gregorian interval during screening.
-3.2. Master Persian search vocabulary
-Use the following vocabulary across all four Iranian databases.
-Group A — General psychiatry
+
+## Master Persian search vocabulary
+
+### Group A — General psychiatry
+
+```
 روانپزشکی
 روان پزشکی
 روان‌پزشکی
@@ -29,8 +36,11 @@ Group A — General psychiatry
 روانپزشکی قانونی
 روانپزشکی سالمندان
 روانپزشکی کودک و نوجوان
+```
 
-Group B — Mood and anxiety disorders
+### Group B — Mood and anxiety disorders
+
+```
 افسردگی
 افسردگی اساسی
 افسردگی پس از زایمان
@@ -53,8 +63,11 @@ Group B — Mood and anxiety disorders
 اختلال استرس پس از سانحه
 استرس پس از سانحه
 اختلال سازگاری
+```
 
-Group C — Psychotic and personality disorders
+### Group C — Psychotic and personality disorders
+
+```
 اسکیزوفرنی
 شیزوفرنی
 روان پریشی
@@ -74,8 +87,11 @@ Group C — Psychotic and personality disorders
 اختلالات تجزیه ای
 اختلالات تجزیه‌ای
 اختلال علائم جسمانی
+```
 
-Group D — Addiction
+### Group D — Addiction
+
+```
 اعتیاد
 سوء مصرف مواد
 سوءمصرف مواد
@@ -93,8 +109,11 @@ Group D — Addiction
 اعتیاد رفتاری
 اعتیاد به اینترنت
 اختلال قمار
+```
 
-Group E — Child and adolescent psychiatry
+### Group E — Child and adolescent psychiatry
+
+```
 اوتیسم
 اتیسم
 اختلال طیف اوتیسم
@@ -112,8 +131,11 @@ Group E — Child and adolescent psychiatry
 سندرم تورت
 ناتوانی ذهنی
 اختلالات رفتاری کودکان
+```
 
-Group F — Other psychiatric conditions
+### Group F — Other psychiatric conditions
+
+```
 خودکشی
 افکار خودکشی
 اقدام به خودکشی
@@ -134,8 +156,11 @@ Group F — Other psychiatric conditions
 اختلالات شناختی
 اختلالات عملکرد جنسی
 ملال جنسیتی
+```
 
-Group G — Psychiatric interventions
+### Group G — Psychiatric interventions
+
+```
 روان درمانی
 روان‌درمانی
 رواندرمانی
@@ -156,3 +181,4 @@ Group G — Psychiatric interventions
 درمان تشنجی الکتریکی
 تحریک مغناطیسی مغز
 تحریک الکتریکی فراجمجمه ای
+```
