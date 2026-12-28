@@ -19,7 +19,6 @@ Evaluating five years of Iranian Psychiatry Research Using AI Agents
 - **Data collection:** Multi-agent AI pipeline
 - **Validation:** Human expert assessment of a representative sample
 - **Analysis:** Descriptive, analytical, and multilevel statistical analysis
-- **Registration:**
 - **Reporting:** Adapted PRISMA 2020 and STROBE, with AI-specific documentation
 
 ## Implementation Phases
